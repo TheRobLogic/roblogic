@@ -69,8 +69,11 @@
     if (document.documentElement.classList.contains("reading")) return;   // the story reader covers the bar
     var a = which();
     if (held) {
-      if (a === held.link || Date.now() > held.until) held = null;
-      else return;
+      // A tapped link stays marked through its scroll, and after it until the reader scrolls on
+      // (so a short last section reached by its link is not handed to the section below it).
+      if (!held.settled && Date.now() > held.until) settle();
+      if (!held.settled || Math.abs(window.scrollY - held.y) <= 2) return;
+      held = null;
     }
     mark(a);
   }
@@ -80,11 +83,12 @@
   window.addEventListener("scroll", queue, { passive: true });
   window.addEventListener("resize", queue);
   window.addEventListener("load", queue);
-  if ("onscrollend" in window) window.addEventListener("scrollend", function () { held = null; queue(); });
+  function settle() { if (held && !held.settled) { held.settled = true; held.y = window.scrollY; } }
+  if ("onscrollend" in window) window.addEventListener("scrollend", settle);
   nav.addEventListener("click", function (ev) {
     var a = ev.target.closest && ev.target.closest('a[href^="#"]');
     if (!a) return;
-    held = { link: a, until: Date.now() + 1500 };
+    held = { link: a, until: Date.now() + 1500, settled: false, y: 0 };
     mark(a);
   });
   update();
@@ -106,7 +110,7 @@
   }
   document.addEventListener("toggle", function (ev) {
     var d = ev.target;
-    if (d && d.classList && d.classList.contains("bx")) save(d);
+    if (d && d.classList && d.classList.contains("bx") && d.hasAttribute("data-box")) save(d);
   }, true);
   // The next tide moves on as the day passes.
   var tides = document.getElementById("tides");
