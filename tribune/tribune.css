@@ -222,3 +222,7 @@ html.reading,html.reading body{overflow:hidden}
 /* comics and crossword sections: their own scoped sheets load after this one */
 #comics #cm{max-width:980px;margin:0 auto;--gutter:0px}
 #crossword #xw{--gutter:0px;background:transparent}
+
+/* crossword: open alone in a new tab */
+.popout{margin:-4px 0 10px;font:15px/1.3 var(--sans)}
+.popout a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
