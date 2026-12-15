@@ -1,0 +1,48 @@
+:root{
+  --paper:#fbf9f4;--ink:#1b1a17;--muted:#5c5850;--rule:#bdb7aa;--heavy:#1b1a17;--accent:#8a2b1f;--strip:#ffffff;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --display:"Bodoni 72",Didot,"Bodoni MT","Times New Roman",Times,serif;
+  --head:"Times New Roman",Times,"Iowan Old Style",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --gutter:16px;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#161513;--ink:#e9e5dc;--muted:#a6a092;--rule:#4a463f;--heavy:#d8d3c8;--accent:#e08a74;--strip:#f4f1ea}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--serif);overflow-wrap:break-word}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.mast{max-width:980px;margin:0 auto;padding:14px var(--gutter) 0;text-align:center}
+.plate{display:inline-block;font:700 clamp(26px,5vw,40px)/1.1 var(--display);text-decoration:none;padding:4px 0 8px}
+.dateline{margin:0;padding:7px 0;font:600 13px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--heavy);border-bottom:3px double var(--heavy)}
+
+main{max-width:980px;margin:0 auto;padding:0 var(--gutter) 64px}
+.strip{padding:22px 0 18px;border-bottom:1px solid var(--rule)}
+.strip h2{margin:0;font:700 24px/1.15 var(--head)}
+.strip h2 a{text-decoration:none}
+.sub{margin:2px 0 10px;font:italic 16px/1.35 var(--serif);color:var(--muted)}
+.strip figure{margin:0}
+.strip img{display:block;max-width:100%;height:auto;margin:0 auto;background:var(--strip)}
+.strip img+img{margin-top:12px}
+.strip figcaption{margin:10px auto 0;max-width:36em;font:italic 17px/1.45 var(--serif)}
+.credit{margin:10px 0 0;font:14px/1.4 var(--sans);color:var(--muted)}
+.credit a{display:inline-block;padding:12px 0;margin:-12px 0;color:var(--ink)}
+.strip.broken figure,.strip.broken .sub{display:none}
+.strip.broken h2{font-size:20px}
+
+.links h2{font:700 13px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:28px 0 6px;color:var(--muted)}
+.links ul{list-style:none;margin:0;padding:0;columns:2 14em;column-gap:32px}
+.links li{break-inside:avoid;border-bottom:1px dotted var(--rule)}
+.links a{display:block;padding:11px 0;font-size:18px}
+
+@media (min-width:700px){
+  :root{--gutter:24px}
+  .strip h2{font-size:28px}
+}
+@media (min-width:1000px){
+  :root{--gutter:32px}
+}
