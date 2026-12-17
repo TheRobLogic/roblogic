@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#13284C">
+<title>Epic Home Renovations | General building contractor, San Diego County</title>
+<meta name="description" content="Epic Home Renovations is a licensed general building contractor in San Diego County. Kitchens, bathrooms, remodels and framing. Call (619) 934-1500.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2313284C'/%3E%3Crect x='10' width='6' height='16' fill='%23FF6B1A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Bitter fallback';src:local('Georgia');font-weight:100 599}
+@font-face{font-family:'Bitter fallback';src:local('Georgia Bold'),local('Georgia-Bold');font-weight:600 900;size-adjust:89%}
+*{box-sizing:border-box}
+:root{
+  --who-ground:#13284C;
+  --who-ink:#F5EDDC;
+  --call-ground:#FF6B1A;
+  --call-ink:#13284C;
+  --pad:max(40px,min(3.9vw,6.2vh));
+  --name:min(17vh,calc((62.5vw - 2 * var(--pad)) / 5.82));
+  --tel:min(calc(var(--name) * .457),calc((37.5vw - 2 * var(--pad)) / 6.94));
+  --mid:max(17px,min(calc(var(--name) * .19),calc((37.5vw - 2 * var(--pad)) / 15.9)));
+  --small:max(17px,calc(var(--name) * .138));
+  --gap:max(14px,calc(var(--pad) * .5));
+  --peek:calc(var(--gap) + 24px);
+  --band:calc(var(--pad) * 1.5);
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--who-ground);
+  color:var(--who-ink);
+  font-family:'Bitter','Bitter fallback',Georgia,'Times New Roman',serif;
+  font-weight:500;
+  font-size:var(--small);
+  line-height:1.4;
+}
+p{margin:0}
+a{color:inherit}
+.nb{white-space:nowrap}
+
+/* First screen: the landing, shortened by --peek so the top edge of the work below shows. */
+.card{
+  display:grid;
+  grid-template-columns:minmax(0,5fr) minmax(0,3fr);
+  grid-template-rows:auto 1fr auto auto;
+  min-height:calc(100vh - var(--peek));
+  min-height:calc(100svh - var(--peek));
+}
+.who,.call{
+  display:grid;
+  grid-row:1/-1;
+  grid-template-rows:auto 1fr auto auto;
+  grid-template-rows:subgrid;
+  padding:var(--pad);
+}
+.who{background:var(--who-ground);color:var(--who-ink)}
+.call{background:var(--call-ground);color:var(--call-ink)}
+.who ::selection,.said ::selection{background:var(--who-ink);color:var(--who-ground)}
+.call ::selection,.reach ::selection{background:var(--call-ink);color:var(--call-ground)}
+
+.what,.base{grid-row:1;font-size:var(--mid);line-height:1.3}
+.what b{font-weight:700;display:block}
+
+h1,.tel{grid-row:3;align-self:end}
+h1{
+  margin:0 0 0 -.016em;
+  font-size:var(--name);
+  font-weight:900;
+  line-height:1;
+  letter-spacing:-.022em;
+}
+h1 span{display:block}
+
+.tel{
+  justify-self:start;
+  margin-bottom:calc(var(--name) * .1706 - .1865em);
+  display:block;
+  font-size:var(--tel);
+  font-weight:900;
+  line-height:1;
+  letter-spacing:0;
+  word-spacing:.08em;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.tel span{display:block}
+.tel:hover span:last-child,
+.tel:focus-visible span:last-child{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
+
+.foot{grid-row:4;margin-top:calc(var(--name) * .3)}
+.foot a,.fine a{padding:14px 0;text-decoration-thickness:.09em;text-underline-offset:.2em}
+.foot a:hover,.fine a:hover{text-decoration-thickness:.16em}
+
+a:focus-visible{outline:3px solid currentColor;outline-offset:6px}
+
+/* Before and after */
+.work{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:var(--gap);
+  padding:var(--gap) var(--pad);
+  background:var(--who-ink);
+}
+.ba{
+  --pos:50%;
+  position:relative;
+  aspect-ratio:3/2;
+  overflow:hidden;
+  container-type:inline-size;
+  touch-action:pan-y;
+  -webkit-user-select:none;
+  user-select:none;
+  cursor:ew-resize;
+  font-size:5vw;
+}
+.f{position:absolute;inset:0}
+.f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
+.f-b{background:var(--who-ground);color:var(--who-ink)}
+.f-a{background:var(--call-ground);color:var(--call-ink);clip-path:inset(0 0 0 var(--pos))}
+.t,.w{position:absolute;margin:0;line-height:1}
+.t{left:5cqw;top:5cqw;font-size:max(17px,5cqw);font-weight:700}
+.w{bottom:4.4cqw;font-size:10cqw;font-weight:900;letter-spacing:-.022em}
+.f-b .w{left:5cqw;margin-left:-.016em}
+.f-a .w{right:5cqw}
+.grip{
+  position:absolute;
+  top:0;bottom:0;
+  left:var(--pos);
+  width:48px;
+  margin-left:-24px;
+  outline:0;
+}
+.grip::before{content:"";position:absolute;top:0;bottom:0;left:22px;width:4px;background:var(--who-ink)}
+.knob{
+  position:absolute;
+  left:0;top:50%;
+  width:48px;height:48px;
+  margin-top:-24px;
+  background:var(--who-ink);
+}
+.knob::before,.knob::after{
+  content:"";
+  position:absolute;
+  top:16px;
+  border:8px solid transparent;
+  border-left-width:0;border-right-width:0;
+}
+.knob::before{left:11px;border-right:9px solid var(--who-ground)}
+.knob::after{right:11px;border-left:9px solid var(--who-ground)}
+.grip:focus-visible .knob{box-shadow:0 0 0 3px var(--who-ground),0 0 0 6px var(--who-ink)}
+/* With photos in place the words become corner labels. */
+.photo .t,.photo .w{padding:.5em .7em;font-size:max(15px,3.2cqw);font-weight:700;letter-spacing:0;background:var(--who-ground);color:var(--who-ink)}
+.photo .t{left:0;top:0}
+.photo .w{bottom:0}
+.photo .f-b .w{left:0;margin-left:0}
+.photo .f-a .w{right:0}
+.photo .grip::before,.photo .knob{box-shadow:0 0 0 2px var(--who-ground)}
+.work .smp{grid-column:1/-1;color:var(--who-ground)}
+
+/* Reviews */
+.said{
+  display:grid;
+  grid-template-columns:minmax(0,3fr) minmax(0,5fr);
+  column-gap:var(--pad);
+  padding:var(--band) var(--pad);
+  background:var(--who-ground);
+  color:var(--who-ink);
+}
+.said h2{
+  margin:0 0 0 -.016em;
+  font-size:calc(var(--name) * .5);
+  font-weight:900;
+  line-height:1;
+  letter-spacing:-.022em;
+}
+.said h2+p{margin-top:.9em}
+.said ol{list-style:none;margin:0;padding:0}
+.said li{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:var(--gap);max-width:34em}
+.said li+li{margin-top:var(--pad)}
+.who-i{
+  width:48px;height:48px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--call-ground);
+  color:var(--call-ink);
+  font-weight:700;
+  font-size:22px;
+  line-height:1;
+}
+.said h3{margin:0;font-size:var(--mid);font-weight:700;line-height:1.3}
+.stars{display:block;width:110px;height:22px;margin:6px 0 10px;fill:var(--call-ground)}
+.said li p{font-size:var(--mid);line-height:1.45}
+
+/* Contact */
+.reach{
+  padding:var(--band) var(--pad) var(--pad);
+  background:var(--call-ground);
+  color:var(--call-ink);
+}
+.num{
+  font-size:min(calc(var(--name) * .9),calc((100vw - 2 * var(--pad)) / 7.2));
+  font-weight:900;
+  line-height:1;
+  word-spacing:.08em;
+  white-space:nowrap;
+}
+.acts{display:flex;gap:var(--gap);margin-top:var(--pad)}
+.acts a{
+  display:flex;align-items:center;justify-content:center;
+  min-width:190px;
+  min-height:64px;
+  padding:0 1.6em;
+  background:var(--call-ink);
+  color:var(--who-ink);
+  font-size:var(--mid);
+  font-weight:700;
+  text-decoration:none;
+}
+.acts a:hover{text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.2em}
+.acts a:focus-visible{outline:3px solid var(--call-ink);outline-offset:4px}
+.fine{margin-top:var(--band);line-height:1.7}
+.fine b{font-weight:700}
+.fine span{display:block}
+
+@media (max-width:960px) and (min-height:501px),(max-width:640px){
+  :root{
+    --pad:max(22px,5.6vw);
+    --name:calc((100vw - 2 * var(--pad)) / 5.82);
+    --tel:calc(var(--name) * .8);
+    --mid:max(19px,min(4vw,30px));
+    --small:max(17px,min(3.2vw,22px));
+    --peek:calc(var(--gap) + 16px);
+  }
+  .card{display:flex;flex-direction:column}
+  .who,.call{display:flex;flex-direction:column;flex:1 1 auto;padding:30px var(--pad)}
+  h1{order:1;align-self:auto}
+  .what{order:2;margin-top:20px}
+  .foot{order:3;margin-top:auto;padding-top:24px}
+  .tel{order:1;align-self:flex-start;margin-bottom:0;white-space:normal}
+  .base{order:3;margin-top:auto;padding-top:24px;font-size:var(--small);line-height:1.4}
+
+  .work{grid-template-columns:minmax(0,1fr)}
+  .ba{aspect-ratio:4/3;font-size:10vw}
+  .said{display:block}
+  .said h2{font-size:calc(var(--name) * .8)}
+  .said ol{margin-top:var(--band)}
+  .said li+li{margin-top:calc(var(--pad) * 1.5)}
+  .acts a{flex:1 1 0;min-width:0}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <section class="who">
+      <h1><span>Epic</span> <span>Home</span> <span>Renovations</span></h1>
+      <p class="what"><b>General building contractor, <span class="nb">San Diego County</span></b> <span class="nb">Kitchens, bathrooms,</span> <span class="nb">remodels, framing</span></p>
+      <p class="foot"><a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">California license #1140928</a>, <span class="nb">Class B, active</span></p>
+    </section>
+    <section class="call">
+      <a class="tel" href="tel:+16199341500"><span>Call</span> <span>(619) 934-1500</span></a>
+      <p class="base">Based in Spring Valley, CA</p>
+    </section>
+  </div>
+
+  <!-- Photos: put the two image paths in data-before and data-after on a trade's .ba (both, e.g. data-before="../img/kitchens-before.jpg" data-after="../img/kitchens-after.jpg"). Empty leaves the color fields. -->
+  <section class="work" aria-label="Before and after">
+    <div class="ba" data-before="../img/kitchens-before.jpg" data-after="../img/kitchens-after.jpg">
+      <div class="f f-b"><h2 class="t">Kitchens</h2><span class="w">Before</span></div>
+      <div class="f f-a"><span class="t" aria-hidden="true">Kitchens</span><span class="w">After</span></div>
+      <div class="grip" role="slider" tabindex="0" aria-label="Kitchens, before and after" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="knob"></span></div>
+    </div>
+    <div class="ba" data-before="../img/bathrooms-before.jpg" data-after="../img/bathrooms-after.jpg">
+      <div class="f f-b"><h2 class="t">Bathrooms</h2><span class="w">Before</span></div>
+      <div class="f f-a"><span class="t" aria-hidden="true">Bathrooms</span><span class="w">After</span></div>
+      <div class="grip" role="slider" tabindex="0" aria-label="Bathrooms, before and after" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="knob"></span></div>
+    </div>
+    <div class="ba" data-before="../img/remodels-before.jpg" data-after="../img/remodels-after.jpg">
+      <div class="f f-b"><h2 class="t">Remodels</h2><span class="w">Before</span></div>
+      <div class="f f-a"><span class="t" aria-hidden="true">Remodels</span><span class="w">After</span></div>
+      <div class="grip" role="slider" tabindex="0" aria-label="Remodels, before and after" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="knob"></span></div>
+    </div>
+    <div class="ba" data-before="../img/framing-before.jpg" data-after="../img/framing-after.jpg">
+      <div class="f f-b"><h2 class="t">Framing</h2><span class="w">Before</span></div>
+      <div class="f f-a"><span class="t" aria-hidden="true">Framing</span><span class="w">After</span></div>
+      <div class="grip" role="slider" tabindex="0" aria-label="Framing, before and after" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span class="knob"></span></div>
+    </div>
+    <p class="smp">Sample</p>
+  </section>
+
+  <section class="said">
+    <div>
+      <h2>Reviews</h2>
+      <p>Sample</p>
+    </div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="st" d="M11 1.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L11 16.5l-5.9 3.1 1.2-6.5L1.5 8.5l6.6-.9z"/></defs></svg>
+    <ol>
+      <li>
+        <span class="who-i" aria-hidden="true">M</span>
+        <div>
+          <h3>Maria G.</h3>
+          <svg class="stars" viewBox="0 0 110 22" role="img" aria-label="5 stars"><use href="#st"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></svg>
+          <p>They redid our kitchen. New cabinets, counters and floor. We love how it came out and we cook at home a lot more now.</p>
+        </div>
+      </li>
+      <li>
+        <span class="who-i" aria-hidden="true">D</span>
+        <div>
+          <h3>David R.</h3>
+          <svg class="stars" viewBox="0 0 110 22" role="img" aria-label="5 stars"><use href="#st"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></svg>
+          <p>Had our hall bathroom redone. The tile looks great and the new shower is so much better than the old tub.</p>
+        </div>
+      </li>
+      <li>
+        <span class="who-i" aria-hidden="true">L</span>
+        <div>
+          <h3>Linda S.</h3>
+          <svg class="stars" viewBox="0 0 110 22" role="img" aria-label="5 stars"><use href="#st"/><use href="#st" x="22"/><use href="#st" x="44"/><use href="#st" x="66"/><use href="#st" x="88"/></svg>
+          <p>They framed a new wall and doorway for us when we opened up the living room. It came out just how we wanted.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="reach" aria-label="Contact">
+    <p class="num">(619) 934-1500</p>
+    <p class="acts"><a href="tel:+16199341500">Call</a><a href="sms:+16199341500">Text</a></p>
+    <p class="fine"><b>Epic Home Renovations Inc</b><span>General building contractor, <span class="nb" style="display:inline">San Diego County</span></span><span><a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">California license #1140928</a>, <span class="nb" style="display:inline">Class B, active</span></span><span>Spring Valley, CA</span></p>
+  </section>
+</main>
+<script>
+(function(){
+  var each=Array.prototype.forEach;
+  each.call(document.querySelectorAll('.ba'),function(ba){
+    var grip=ba.querySelector('.grip'),pos=50,drag=null;
+    var name=ba.querySelector('.t').textContent;
+
+    if(ba.dataset.before&&ba.dataset.after){
+      [['.f-b',ba.dataset.before,' before'],['.f-a',ba.dataset.after,' after']].forEach(function(p){
+        var img=new Image();
+        img.loading='lazy';img.decoding='async';img.width=1600;img.height=1067;
+        img.src=p[1];img.alt=name+p[2];img.draggable=false;
+        var f=ba.querySelector(p[0]);
+        f.insertBefore(img,f.firstChild);
+      });
+      ba.classList.add('photo');
+    }
+
+    function set(p){
+      pos=Math.max(0,Math.min(100,p));
+      ba.style.setProperty('--pos',pos+'%');
+      grip.setAttribute('aria-valuenow',Math.round(pos));
+    }
+    function at(x){
+      var r=ba.getBoundingClientRect();
+      set((x-r.left)/r.width*100);
+    }
+    function hold(id){try{ba.setPointerCapture(id)}catch(e){}}
+
+    ba.addEventListener('pointerdown',function(e){
+      if(e.button)return;
+      /* A finger only takes the divider once it moves sideways, so the page still scrolls. */
+      drag={id:e.pointerId,x:e.clientX,y:e.clientY,on:e.pointerType!=='touch'};
+      if(drag.on){hold(e.pointerId);at(e.clientX);e.preventDefault();}
+    });
+    ba.addEventListener('pointermove',function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      if(!drag.on){
+        var dx=Math.abs(e.clientX-drag.x),dy=Math.abs(e.clientY-drag.y);
+        if(dx<6||dx<=dy)return;
+        drag.on=true;hold(e.pointerId);
+      }
+      at(e.clientX);
+    });
+    ba.addEventListener('pointerup',function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      if(!drag.on)at(e.clientX);
+      drag=null;
+    });
+    ba.addEventListener('pointercancel',function(){drag=null});
+
+    grip.addEventListener('keydown',function(e){
+      var k=e.key,p=pos;
+      if(k==='ArrowLeft'||k==='ArrowDown')p-=4;
+      else if(k==='ArrowRight'||k==='ArrowUp')p+=4;
+      else if(k==='PageDown')p-=20;
+      else if(k==='PageUp')p+=20;
+      else if(k==='Home')p=0;
+      else if(k==='End')p=100;
+      else return;
+      e.preventDefault();
+      set(p);
+    });
+  });
+})();
+</script>
+<script>
+// visit beacon — every hit, skip bots, fail silent (roblogic.org only)
+try {
+  const ua = navigator.userAgent.toLowerCase();
+  if (location.hostname === 'roblogic.org' && !/bot|crawler|spider|preview|facebookexternal|slackbot|twitterbot|linkedinbot|whatsapp|discordbot/.test(ua)) {
+    fetch('/beacon', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        page: 'epic-3a',
+        ref: document.referrer || 'direct',
+        tag: 'house'
+      })
+    }).catch(() => {});
+  }
+} catch (e) {}
+</script>
+</body>
+</html>
