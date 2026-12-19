@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:00:06.349Z",
+  "updated": "2026-12-19T16:00:06.799Z",
   "count": 142,
   "licenses": [
     {
@@ -2027,6 +2027,28 @@
       "isNew": false
     },
     {
+      "fileNumber": "00680175",
+      "licenseType": 41,
+      "typeLabel": "On-Sale Beer & Wine — Eating Place",
+      "category": "on-premise",
+      "status": "ACTIVE",
+      "issueDate": "2026-10-14",
+      "expirationDate": "2027-09-30",
+      "businessName": "ZAB & SOUL INC",
+      "dbaName": "KANNA THAI KITCHEN",
+      "displayName": "KANNA THAI KITCHEN",
+      "address": "5535 CLAIREMONT MESA BLVD",
+      "address2": null,
+      "city": "SAN DIEGO",
+      "zip": "92117-2342",
+      "lat": 32.834242582738,
+      "lng": -117.174342805967,
+      "phone": null,
+      "website": null,
+      "actionCode": "ORI",
+      "isNew": true
+    },
+    {
       "fileNumber": "00680170",
       "licenseType": 41,
       "typeLabel": "On-Sale Beer & Wine — Eating Place",
@@ -2069,28 +2091,6 @@
       "website": null,
       "actionCode": "PER",
       "isNew": false
-    },
-    {
-      "fileNumber": "00680175",
-      "licenseType": 41,
-      "typeLabel": "On-Sale Beer & Wine — Eating Place",
-      "category": "on-premise",
-      "status": "ACTIVE",
-      "issueDate": "2026-10-14",
-      "expirationDate": "2027-09-30",
-      "businessName": "ZAB & SOUL INC",
-      "dbaName": "KANNA THAI KITCHEN",
-      "displayName": "KANNA THAI KITCHEN",
-      "address": "5535 CLAIREMONT MESA BLVD",
-      "address2": null,
-      "city": "SAN DIEGO",
-      "zip": "92117-2342",
-      "lat": 32.834242582738,
-      "lng": -117.174342805967,
-      "phone": null,
-      "website": null,
-      "actionCode": "ORI",
-      "isNew": true
     },
     {
       "fileNumber": "00679043",
